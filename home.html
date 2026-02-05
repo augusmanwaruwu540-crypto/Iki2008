@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gorengan Mas Agus</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f5f6fa;
+            color: #333;
+        }
+
+        /* ===== NAVBAR ===== */
+        header {
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            padding: 15px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: white;
+        }
+
+        .logo span {
+            color: #fff3e0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffe0b2;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: url('https://images.unsplash.com/photo-1604908177522-040d41b9f0f1') center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.55);
+        }
+
+        .hero-content {
+            position: relative;
+            color: white;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #ff9800;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ff5722;
+        }
+
+        /* ===== SECTION ===== */
+        section {
+            padding: 80px 40px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            color: #ff5722;
+        }
+
+        /* ===== MENU ===== */
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .menu-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #ff5722;
+            font-weight: 700;
+            margin-top: 10px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer span {
+            color: #ff9800;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 15px;
+            }
+
+            .hero-content h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <header>
+        <div class="navbar">
+            <div class="logo">Gorengan <span>iki</span></div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero" id="home">
+        <div class="hero-content">
+            <h1>Gorengan Mas iki</h1>
+            <p>Gurih, renyah, dan hangat. Gorengan favorit semua kalangan.</p>
+            <a href="#menu" class="btn">Lihat Menu</a>
+        </div>
+    </div>
+
+    <!-- MENU -->
+    <section id="menu">
+        <div class="section-title">
+            <h2>Menu Andalan</h2>
+        </div>
+        <div class="menu">
+            <div class="menu-card">
+                <h3>Tahu Isi</h3>
+                <p>Tahu isi sayur dengan bumbu khas.</p>
+                <div class="price">Rp 1.000</div>
+            </div>
+            <div class="menu-card">
+                <h3>Bakwan</h3>
+                <p>Bakwan renyah penuh sayuran.</p>
+                <div class="price">Rp 1.000</div>
+            </div>
+            <div class="menu-card">
+                <h3>Tempe Goreng</h3>
+                <p>Tempe gurih digoreng dadakan.</p>
+                <div class="price">Rp 1.500</div>
+            </div>
+            <div class="menu-card">
+                <h3>Pisang Goreng</h3>
+                <p>Pisang manis dengan balutan tepung.</p>
+                <div class="price">Rp 2.500</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang">
+        <div class="section-title">
+            <h2>Tentang saya</h2>
+        </div>
+        <p style="max-width:800px; margin:auto; text-align:center;">
+            Gorengan khas medan yang di buat oleh iki sangatlah renyah dan sangat enak dinikmati dengan secangkir kopi dan yang tidak pernah bohong rasanya.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="kontak">
+        <p>&copy; 2026 <span>Gorengan iki</span>. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>

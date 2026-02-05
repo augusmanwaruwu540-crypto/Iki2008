@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Gorengan iki</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background: #f5f6fa;
+        }
+        header {
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            padding: 15px 40px;
+        }
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 500;
+        }
+        h1 {
+            text-align: center;
+            margin: 40px 0;
+            color: #ff5722;
+        }
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            padding: 0 40px 60px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .price {
+            color: #ff5722;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="kontak.html">Kontak</a>
+</header>
+
+<h1>Daftar Menu Gorengan</h1>
+
+<div class="menu">
+    <div class="card">
+        <h3>Tahu Isi</h3>
+        <p>Isi sayur, gurih & renyah</p>
+        <div class="price">Rp 2.000</div>
+    </div>
+    <div class="card">
+        <h3>Bakwan</h3>
+        <p>Penuh sayuran segar</p>
+        <div class="price">Rp 2.000</div>
+    </div>
+    <div class="card">
+        <h3>Tempe Goreng</h3>
+        <p>Gurih dan crispy</p>
+        <div class="price">Rp 1.500</div>
+    </div>
+    <div class="card">
+        <h3>Pisang Goreng</h3>
+        <p>Manis dan lembut</p>
+        <div class="price">Rp 2.500</div>
+    </div>
+</div>
+
+</body>
+</html>
